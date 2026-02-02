@@ -7,15 +7,15 @@ export default function FindAccount() {
   const router = useRouter();
   const [accountInfo, setAccountInfo] = useState('');
 
-  const handleSubmit = (e) => {
-    e.preventDefault();
-    console.log('Finding account for:', accountInfo);
-    // Add your account recovery logic here
-  };
+ const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+  e.preventDefault();
+  console.log('Finding account for:', accountInfo);
+};
 
-  const handleChange = (e) => {
-    setAccountInfo(e.target.value);
-  };
+const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+  setAccountInfo(e.target.value);
+};
+
 
   return (
     <div className="min-h-screen bg-white flex items-center justify-center p-4 sm:p-6 lg:p-8">
